@@ -1,0 +1,18 @@
+{
+  "name": "Mi dinero - Control semanal",
+  "short_name": "Mi dinero",
+  "description": "Organiza tu sueldo, ahorro y pago de Plata.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#101827",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
