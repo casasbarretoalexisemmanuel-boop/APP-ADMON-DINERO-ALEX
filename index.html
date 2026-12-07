@@ -34,3 +34,4 @@ $('payday').onchange=$('reminderTime').onchange=saveReminder;
 function checkReminder(){let now=new Date(),key=now.getFullYear()+'-'+now.getMonth()+'-'+now.getDate(),parts=data.reminderTime.split(':').map(Number),due=now.getDay()===Number(data.payday)&&now.getHours()>=parts[0]&&now.getMinutes()>=parts[1];if(due&&localStorage.getItem('lastReminder')!==key){localStorage.setItem('lastReminder',key);notify('Día de pago: aparta tu dinero','Sueldo: '+money(data.salary)+'. Revisa tus apartados de la semana.')}} 
 render();checkReminder();setInterval(checkReminder,60000);if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
 </script></body></html>
+<!-- Android APK build workflow trigger -->
